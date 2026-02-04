@@ -11,4 +11,3 @@ Route::get('/', function() {
 // CRUD routes for books
 Route::resource('books', BookController::class);
 
-// Isa ka route
