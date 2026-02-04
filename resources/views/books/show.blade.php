@@ -1,0 +1,7 @@
+<h1>Book Details</h1>
+<p><strong>Title:</strong> {{ $book->title }}</p>
+<p><strong>Author:</strong> {{ $book->author }}</p>
+<p><strong>Description:</strong> {{ $book->description }}</p>
+<br>
+<a href="{{ route('books.index') }}">Back to List</a>
+ 
